@@ -1,0 +1,150 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* background-color: bisque; */
+    box-sizing: border-box;
+    /* height: 700px; */
+}
+nav{
+    background-color: black;
+    width: 100%;
+}
+.Navigation{
+    background-color: black ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+li{
+    color: white;
+    margin: 10px;
+    float: right;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+ul{
+    margin: 10px;
+    display: flex;
+    list-style: none;
+    
+    
+
+}
+li:hover a{
+    background-color: red;
+    border-radius:5px;
+    padding: 10px;
+            }
+
+.Cart-1{
+background-color: white;
+align-items: center;
+justify-content: space-between;
+/* border: 2px solid; */
+position: center;
+}                
+
+.TableD{
+   display: flex;
+
+}
+
+.Itemdiv{
+    font-style: arial;
+
+}
+.Quatity{
+    background-color: red;
+    padding: 2px;
+    border-radius: 12px;
+    border: 1px solid;
+    color: white;
+
+
+}
+.Remove{
+    background-color: red;
+    color: white;
+    padding: 5px;
+    border-radius: 12px;
+    border: 1px solid;
+
+
+
+}
+.TableD img{
+    display: flex;
+    flex-wrap: wrap;
+    height: 100px;
+    border: 2px solid;
+    border-radius: 12px;
+    margin: 10px;
+    width: 100px
+}
+
+.Grand{
+    padding: 20px;
+    margin: 20px;
+    align-items: center;
+    margin: 200px;
+    padding: 200px;
+    background-color: orange;
+}
+.Total{
+  padding: 20px;
+  text-align: center;
+  border-radius: 12px;
+}
+table{
+
+    border-collapse: ;
+    font-style: italic;
+    border-radius: 12px;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 0px 10px 10px;
+}
+th{
+
+background-color: orange;
+padding: 10px;
+}
+td{
+    text-align: center;
+}
+.menu-btn{
+    display: none;
+    /* padding: px; */
+    font-size: 20px;
+    cursor: pointer;
+    background: none;
+    color: white;
+}
+
+@media(max-width: 900px){
+
+    
+
+    .menu-btn{
+        display:block;
+    }
+
+    #navMenu{
+        display:none;
+        flex-direction:column;
+        position:absolute;
+        top:40px;
+        right:0;
+        width:200px;
+        background:black;
+        padding:20px;
+        align-items: center;
+    }
+
+    #navMenu.show{
+        display:flex;
+    }
+}

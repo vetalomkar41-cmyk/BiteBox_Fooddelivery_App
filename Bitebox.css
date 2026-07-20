@@ -1,0 +1,172 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* background-color: bisque; */
+    box-sizing: border-box;
+    /* height: 700px; */
+}
+nav{
+    background-color: black;
+    width: 100%;
+}
+.Navigation{
+    background-color: black ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+li{
+    color: white;
+    margin: 10px;
+    float: right;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+ul{
+    margin: 10px;
+    display: flex;
+    list-style: none;
+    
+    
+
+}
+li:hover a{
+    background-color: red;
+    border-radius:5px;
+    padding: 10px;
+}
+
+.hero{
+    background-image: url(/images/background.png.jpg) ;
+    /* width: 100%; */
+    height:120vh;
+    text-align: center;
+    color: white;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+}
+.hero-content{
+    font-size: larger;
+    font-weight: bolder;
+
+}
+button{
+    background-color: orange;
+    border:none;
+    border-radius: 30px;
+    padding: 5px;
+    font-size: medium;
+    font-style: italic;
+}
+
+.video-section{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    background-color: blanchedalmond;
+
+}
+.video-text{
+    font-size: larger;
+    align-items: center;
+    
+}
+.video-box{
+    float: right;
+    border-radius: 10px;
+
+}
+
+.Footer-container{
+    background-color: black;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    /* gap: 25px; */
+    align-items: center;
+
+}
+.Footer-box{
+ align-items: center;
+ margin: 15px;
+
+}
+.Footer-box li{
+    display: block;
+    list-style: None;
+    padding: 0;
+    /* text-align: center; */
+
+}
+.Social-icon{
+    border-radius: 1px solid;
+
+}
+
+
+.Footer-box h3{
+    color: white;
+    margin-bottom: 15px;
+    /* text-align: center; */
+}
+
+
+.Footer-box p{
+    color: white;
+    list-style: inside;
+}
+.Footer-box span{
+    color: red
+
+}
+.Footer-Bottom{
+
+
+
+}
+.Footer-Bottom p{
+    color: white;
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid grey;
+    width: 100%;
+}
+.menu-btn{
+    display: none;
+    /* padding: px; */
+    font-size: 20px;
+    cursor: pointer;
+    background: none;
+    color: white;
+}
+
+@media(max-width: 900px){
+
+    
+
+    .menu-btn{
+        display:block;
+    }
+
+    #navMenu{
+        display:none;
+        flex-direction:column;
+        position:absolute;
+        top:40px;
+        right:0;
+        width:200px;
+        background:black;
+        padding:20px;
+        align-items: center;
+    }
+
+    #navMenu.show{
+        display:flex;
+    }
+}
+
+
+

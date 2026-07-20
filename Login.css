@@ -1,0 +1,133 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* background-image: url(/images/background.png.jpg); */
+    box-sizing: border-box;
+    /* height: 700px; */
+}
+nav{
+    background-color: black;
+    width: 100%;
+}
+.Navigation{
+    background-color: black ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+li{
+    color: white;
+    margin: 10px;
+    float: right;
+}
+.nav a{
+    color: white;
+    text-decoration: none;
+}
+ul{
+    margin: 10px;
+    display: flex;
+    list-style: none;
+    
+    
+
+}
+li:hover a{
+    background-color: red;
+    border-radius:5px;
+    padding : 10px;
+}
+
+.Login{
+width: 100%;
+min-height: 100vh;
+display: flex;
+justify-content: center;
+align-items: center;
+text-align: center;
+
+gap: 15px;
+
+}
+.Loginbox{
+    width: 350px;
+    background-color: black;
+    padding: 40px;
+    margin-left: auto;
+    margin-right: auto;
+    /* margin-top: auto;
+    margin-bottom: auto; */
+    border-radius: 12px;
+    text-align: center;
+    flex-direction: column;
+    display: flex;
+    gap: 15px;
+
+
+}
+a{
+    color:white;
+}
+p{
+    color: white;
+}
+h2{
+
+color: white;
+}
+h3{
+    color: white;
+}
+button{
+    padding: 5px;
+    margin: 10px;
+    background-color: darkorange;
+    border: 1px solid;
+    font-size: medium;
+    border-radius: 12px;
+}
+a:hover{
+    color: black;
+    background-color: orange;
+    border-radius: 12px;
+    padding: 5px;
+}
+.error{
+    color: red;
+}
+.menu-btn{
+    display: none;
+    /* padding: px; */
+    font-size: 20px;
+    cursor: pointer;
+    background: none;
+    color: white;
+}
+
+
+
+@media(max-width: 900px){
+
+    
+
+    .menu-btn{
+        display:block;
+    }
+
+    #navMenu{
+        display:none;
+        flex-direction:column;
+        position:absolute;
+        top:40px;
+        right:0;
+        width:200px;
+        background:black;
+        padding:20px;
+        align-items: center;
+    }
+
+    #navMenu.show{
+        display:flex;
+    }
+}

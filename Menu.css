@@ -1,0 +1,130 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* background-color: bisque; */
+    box-sizing: border-box;
+    /* height: 700px; */
+}
+nav{
+    background-color: black;
+    width: 100%;
+}
+.Navigation{
+    background-color: black ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+li{
+    color: white;
+    margin: 10px;
+    float: right;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+ul{
+    margin: 10px;
+    display: flex;
+    list-style: none;
+    
+    
+
+}
+li:hover a{
+    background-color: red;
+    border-radius:5px;
+    padding : 10px;
+}
+.deals{
+   background-color: brown;
+   display: flex;
+   flex-direction: row;
+   flex-wrap: wrap;
+    text-align: center;
+    /* padding: 10px;
+    margin: 10px; */
+
+}
+.Card{
+    border: 2px solid;
+max-width: 30%;
+border-radius: 20px;
+background-color: yellow;
+padding: 10px;
+text-align: center;
+margin: 10px;
+}
+.Card img{
+    border: 2px solid;
+    border-radius: 20px ;
+    height: 150px;
+}
+.Card p{
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+}
+button{
+    background-color: orange;
+    padding: 10px;
+    margin: 10px;
+    border: 2px solid;
+    border-radius: 20px;
+}
+li:hover{
+    color: blue
+}
+.Menu{
+    text-align: center;
+    margin: 10px;
+    font-family:'Courier New', Courier, monospace
+}
+
+.Icon-bar{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: nowrap;
+    /* flex-direction: row; */
+}
+.Icon-bar img{
+    height: 30px;
+    border: 2px solid;
+    border-radius: 50%;
+}
+.menu-btn{
+    display: none;
+    /* padding: px; */
+    font-size: 20px;
+    cursor: pointer;
+    background: none;
+    color: white;
+}
+
+@media(max-width: 900px){
+
+    
+
+    .menu-btn{
+        display:block;
+    }
+
+    #navMenu{
+        display:none;
+        flex-direction:column;
+        position:absolute;
+        top:40px;
+        right:0;
+        width:200px;
+        background:black;
+        padding:20px;
+        align-items: center;
+    }
+
+    #navMenu.show{
+        display:flex;
+    }
+}

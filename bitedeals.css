@@ -1,0 +1,206 @@
+*{
+    margin: 0;
+    padding: 0;
+    /* background-color: bisque; */
+    box-sizing: border-box;
+    /* height: 700px; */
+}
+nav{
+    background-color: black;
+    width: 100%;
+}
+.Navigation{
+    background-color: black ;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+li{
+    color: white;
+    margin: 10px;
+    float: right;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+ul{
+    margin: 10px;
+    display: flex;
+    list-style: none;
+    
+    
+
+}
+li:hover a{
+    background-color: red;
+    border-radius:5px;
+    padding : 10px;
+}
+.Bitedeals{
+padding: 40px;
+background-color: #f8f8ff;
+
+}
+.Deal-1{
+    background-color:orange;
+    text-align: center;
+    border-radius: 20px;
+    padding: 50px;
+    margin-bottom: 40px;
+    box-shadow: 10px 10px 10px;
+
+}
+.Deal-1 h1{
+    color: black;
+    font-size: 40px;
+}
+.Deal-1 p{
+    color: black;
+    font-size: 18px;
+}
+.Deal-card{
+    padding: 40px;
+    background: #fff;
+    background-color: white;
+    border: 3pxsolid white;
+    border-radius: 20px;
+    /* padding: 20px; */
+    margin: 20px;
+    box-shadow: 0px 5px 5px;
+
+
+}
+.Section-title{
+    text-align: center;
+    
+
+
+}
+.Card{
+ text-align: center;
+ border-radius: 12px;
+ box-shadow: 0px 5px 10px;
+ padding: 10px;
+ margin: 10px;
+ transition: 0.3s;
+ flex-direction: row;
+ flex-wrap: nowrap;
+ background-color: white;
+
+
+
+}
+.Card img{
+    border: 2px solid;
+    border-radius: 20px;
+}
+.combo-container{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 25px;
+    
+
+}
+span{
+    color: coral;
+    border: none;
+    border-radius: 2px;
+}
+button{
+    background-color: darkorange;
+    border: none;
+    border-radius: 12px;
+    padding: 10px;
+    font-size: medium;
+    font-style: bolder;
+}
+
+.Card button:hover{
+
+}
+.Card :hover{
+    transfrom: translatey(-8px)
+}
+
+.Deals-3{
+
+     padding: 40px;
+    background: #fff;
+    background-color: white;
+    border: 3pxsolid white;
+    border-radius: 20px;
+    /* padding: 20px; */
+    margin: 20px;
+    box-shadow: 0px 5px 5px;
+    
+
+
+}
+.deals-card{
+    background-color: white;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px ;
+    margin: 10px;
+    width: 40%;
+
+
+}
+.section-4{
+    /* text-align: center; */
+
+
+}
+.Deals-page{
+   display: flex;
+flex-wrap: nowrap;
+/* gap: 20px; */
+justify-content: space-between;
+}
+
+span{
+    background-color: black;
+    color: white;
+    padding: 2px;
+    border-radius: 12px;
+}
+.menu-btn{
+    display: none;
+    /* padding: px; */
+    font-size: 20px;
+    cursor: pointer;
+    background: none;
+    color: white;
+}
+
+
+
+@media (max-width:768px){
+
+    .menu-btn{
+        display:block;
+    }
+
+    #navMenu{
+        display:none;
+        flex-direction:column;
+        position:absolute;
+        top:40px;
+        right:0;
+        width:200px;
+        background:black;
+        padding:20px;
+        align-items: center;
+    }
+
+    #navMenu li{
+        /* border: 5px solid white ; */
+    }
+
+    #navMenu.show{
+        display:flex;
+    }
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="heading" onclick="changecolor()">Hello world</h1>
+
+    <button onclick="confirm('Do you know?')">Confirm</button>
+    <button onclick="alert('Hello')">Click here</button>
+    <button onclick="testing()">Call function</button>
+
+
+    <script>
+        function testing(){
+            var age= prompt("Enter your age: ");
+        
+        if(age > 18){
+            alert("Eligible for driving");
+
+        }else( age < 18)
+        {
+            alert("Not eligible for driving");
+        }
+        }
+        function changecolor(){
+        document.getElementById("heading").innerHTML="bye world"; }
+         
+        const card1= document.createElement("div");
+        card1.style.width="300px";
+        card1.style.height="300px";
+        card1.style.backgroundColor="purple";
+
+        const img = document.createElement("img");
+        img.src ="C:\Users\Admin\Desktop\itvedant\images\burger.jpg"
+
+        const heading = document.createElement("h2");
+        heading.innerhtml ="burger";
+
+        const button= document.createElement("Button");
+
+        card1.appendChild(img);
+        card1.appendChild(heading);
+        card1.appendChild(button);
+        
+
+        document.body.appendChild(card1);
+
+        
+
+                
+    </script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+*{
+padding: 0;
+margin: 0;
+
+}
+
+body{
+    background-color: antiquewhite;
+}
+div{
+    height: 300px;
+    width: 300px;
+    background-color: aqua;
+    
+}
+@media (max-width: 900px) {
+    
+    div{
+    height: 300px;
+    width: 300px;
+    background-color: aqua;
+    background-image: url(https://static.vecteezy.com/system/resources/thumbnails/001/849/553/small/modern-gold-background-free-vector.jpg);
+    text-align: center;
+    text-shadow: 10px 5px 10px;
+    color: aqua;
+    text-decoration: underline;
+}
+
+}
